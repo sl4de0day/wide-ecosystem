@@ -56,13 +56,13 @@ mirror_one() {
   notes="$(printf '%s\n\n%s\n\n%s\n' \
     "Installers for $name $tag, mirrored from [$source_repo]($GITHUB_SERVER_URL/$source_repo/releases/tag/$tag)." \
     "Every file was verified against the source SHA256SUMS before publishing. Full release notes live on the source release." \
-    "Verify after download: \`sha256sum --ignore-missing -c SHA256SUMS\`")"
+    "Verify after download in PowerShell: \`Get-FileHash .\*.exe -Algorithm SHA256\` and compare with SHA256SUMS.")"
 
   if [ "$DRY_RUN" = "1" ]; then
     echo "  dry run: would publish $mirror_tag with:"
-    ls -1 "$work" | sed 's/^/    /'
+    ls -1 "$work"/*.exe "$work"/SHA256SUMS | xargs -n1 basename | sed 's/^/    /'
   else
-    gh release create "$mirror_tag" -R "$TARGET" --title "$name $tag" --notes "$notes" "$work"/*
+    gh release create "$mirror_tag" -R "$TARGET" --title "$name $tag" --notes "$notes" "$work"/*.exe "$work"/SHA256SUMS
     echo "  published $mirror_tag"
   fi
   rm -rf "$work"

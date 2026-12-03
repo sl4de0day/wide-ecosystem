@@ -45,7 +45,7 @@ Every product runs on the same security rules, so a vulnerability caught in one 
 
 ## Install
 
-**Desktop (Windows and Linux).** Download Wide IDE or Wide App from [Releases](https://github.com/sl4de0day/wide-ecosystem/releases). Each release carries the Windows installer, Linux packages (`.deb`, `.tar.gz`, `.tar.zst`), and a `SHA256SUMS` file to verify them. The apps update themselves from their own repositories after install.
+**Desktop (Windows).** Download Wide IDE or Wide App from [Releases](https://github.com/sl4de0day/wide-ecosystem/releases). Each release carries the Windows installer and a `SHA256SUMS` file to verify it. The apps update themselves from their own repositories after install.
 
 **Terminal.**
 
@@ -67,11 +67,7 @@ pip install wide-sdk
 
 ## Verify a download
 
-```bash
-sha256sum --ignore-missing -c SHA256SUMS
-```
-
-On Windows PowerShell:
+In PowerShell:
 
 ```powershell
 Get-FileHash .\Wide-Setup-*.exe -Algorithm SHA256
