@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sl4de0day/wide/releases">Downloads</a> ·
+  <a href="https://github.com/sl4de0day/wide-ecosystem/releases">Downloads</a> ·
   <a href="#products">Products</a> ·
   <a href="#how-it-fits-together">How it fits together</a> ·
   <a href="#install">Install</a> ·
@@ -17,7 +17,7 @@
 
 ---
 
-This repository is the front door of the Wide ecosystem. It holds no source code: every product lives in its own repository, and the latest desktop installers are mirrored to this repository's [Releases](https://github.com/sl4de0day/wide/releases) automatically.
+This repository is the front door of the Wide ecosystem. It holds no source code: every product lives in its own repository, and the latest desktop installers are mirrored to this repository's [Releases](https://github.com/sl4de0day/wide-ecosystem/releases) automatically.
 
 ## Products
 
@@ -45,7 +45,7 @@ Every product runs on the same security rules, so a vulnerability caught in one 
 
 ## Install
 
-**Desktop (Windows and Linux).** Download Wide IDE or Wide App from [Releases](https://github.com/sl4de0day/wide/releases). Each release carries the Windows installer, Linux packages (`.deb`, `.tar.gz`, `.tar.zst`), and a `SHA256SUMS` file to verify them. The apps update themselves from their own repositories after install.
+**Desktop (Windows and Linux).** Download Wide IDE or Wide App from [Releases](https://github.com/sl4de0day/wide-ecosystem/releases). Each release carries the Windows installer, Linux packages (`.deb`, `.tar.gz`, `.tar.zst`), and a `SHA256SUMS` file to verify them. The apps update themselves from their own repositories after install.
 
 **Terminal.**
 
