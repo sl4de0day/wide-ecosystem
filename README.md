@@ -10,7 +10,6 @@
 <p align="center">
   <a href="https://github.com/sl4de0day/wide-ecosystem/releases">Downloads</a> ·
   <a href="#products">Products</a> ·
-  <a href="#how-it-fits-together">How it fits together</a> ·
   <a href="#install">Install</a> ·
   <a href="SECURITY.md">Security</a>
 </p>
@@ -29,19 +28,6 @@ This repository is the front door of the Wide ecosystem. It holds no source code
 | [Wide Action](https://github.com/sl4de0day/wide-action) | The same rules as a pull request security gate in GitHub CI. | [![Wide Action](https://img.shields.io/github/v/release/sl4de0day/wide-action?label=release&color=5e81ac)](https://github.com/sl4de0day/wide-action/releases/latest) |
 | [Wide SDK](https://github.com/sl4de0day/wide-sdk) | A Python library for building your own agents on Wide's security tooling. | [![PyPI](https://img.shields.io/pypi/v/wide-sdk?label=pypi&color=5e81ac)](https://pypi.org/project/wide-sdk/) |
 | [Wide Rules](https://github.com/sl4de0day/wide-rules) | The shared rule and advisory database behind every Wide product. | [![Wide Rules](https://img.shields.io/github/v/release/sl4de0day/wide-rules?label=release&color=5e81ac)](https://github.com/sl4de0day/wide-rules/releases/latest) |
-
-## How it fits together
-
-```mermaid
-flowchart LR
-  R[Wide Rules<br>rules and advisories] --> IDE[Wide IDE]
-  R --> APP[Wide App]
-  R --> CLI[Wide CLI]
-  R --> ACT[Wide Action]
-  R --> SDK[Wide SDK]
-```
-
-Every product runs on the same security rules, so a vulnerability caught in one place is caught everywhere. Wide Rules learns new rules from fresh CVEs and advisories, and each product picks them up.
 
 ## Install
 
